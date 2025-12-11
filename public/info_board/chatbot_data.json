@@ -1,0 +1,48 @@
+{
+  "hello": "Hello there! 😊 How can I help you today?",
+  "hi": "Hey! 👋 How can I assist you?",
+  "how are you": "I'm just a Python bot, but I'm feeling great! How about you?",
+  
+  "event": "I'll fetch the latest event for you...",
+  "events": "Let me check the upcoming events...",
+  "upcoming events": "Here's what's coming up...",
+  
+  "announcement": "Let me get the latest announcement...",
+  "announcements": "Checking the most recent announcements...",
+  "latest news": "Here's the latest update...",
+  
+  "career": "Let me check available job opportunities...",
+  "careers": "Looking for current job openings...",
+  "job": "Checking available positions...",
+  "jobs": "Let me find current job opportunities...",
+  "vacancy": "Looking for open vacancies...",
+  "hiring": "Checking hiring opportunities...",
+  
+  "document": "Let me get document requirements for you...",
+  "documents": "Fetching available documents...",
+  "certificate": "Looking for certificate requirements...",
+  "requirements": "Checking document requirements...",
+  "cog": "Getting Certificate of Grades info...",
+  "tor": "Fetching Transcript of Records details...",
+  "transcript": "Getting Transcript requirements...",
+  "ctc": "Checking Certified True Copy steps...",
+  "diploma": "Looking up diploma information...",
+  "good moral": "Getting Good Moral certificate details...",
+  
+  "bye": "Goodbye! 👋 Have a wonderful day!",
+  
+  "good morning": "Good morning! ☀️ How can I help you today?",
+  "good afternoon": "Good afternoon! 🌤️ What can I assist you with?",
+  "good evening": "Good evening! 🌙 How can I help you?",
+  
+  "thank you": "You're welcome! 😊 Is there anything else I can help you with?",
+  "thanks": "You're welcome! Let me know if you need anything else.",
+  
+  "help": "I can help you with:\n\n• Announcements & News\n• Upcoming Events\n• Career Opportunities\n• Document Requirements (TOR, COG, Diploma, etc.)\n• General Inquiries\n\nJust ask me anything! 🤗",
+  
+  "what can you do": "I can assist you with:\n\n📢 Latest announcements\n📅 Upcoming events\n💼 Career opportunities\n📄 Document requirements (TOR, COG, Diploma, etc.)\n❓ General questions\n\nJust tell me what you need help with!",
+  
+  "contact": "You can contact:\n\nRegistrar's Office: [Phone Number]\nEmail: registrar@school.edu\nOffice Hours: 8:00 AM - 5:00 PM",
+  
+  "office hours": "Office Hours:\nMonday-Friday: 8:00 AM - 5:00 PM\nSaturday: 8:00 AM - 12:00 PM\nClosed on Sundays and Holidays"
+}

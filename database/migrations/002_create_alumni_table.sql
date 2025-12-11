@@ -1,0 +1,35 @@
+-- Migration: Create alumni table
+-- Description: Main table for alumni users
+
+CREATE TABLE IF NOT EXISTS `uap_alumni` (
+  `id` int(11) NOT NULL AUTO_INCREMENT,
+  `student_no` varchar(20) NOT NULL,
+  `email` varchar(255) NOT NULL,
+  `first_name` varchar(255) NOT NULL,
+  `middle_name` varchar(255) DEFAULT NULL,
+  `last_name` varchar(255) NOT NULL,
+  `birthdate` date DEFAULT NULL,
+  `gender` enum('Male','Female','Prefer not to say') DEFAULT NULL,
+  `civil_status` enum('Single','Married','Separated/Divorced','Widowed','Other') DEFAULT NULL,
+  `contact_number` varchar(50) DEFAULT NULL,
+  `current_address` text DEFAULT NULL,
+  `emergency_contact` varchar(255) DEFAULT NULL,
+  `profile_picture` varchar(255) DEFAULT '/images/default_avatar.jpg',
+  `password` varchar(255) DEFAULT NULL,
+  `status` enum('approved','pending','rejected') DEFAULT 'pending',
+  `alumni_no` varchar(20) DEFAULT NULL,
+  `activation_token` varchar(255) DEFAULT NULL,
+  `created_at` timestamp NOT NULL DEFAULT current_timestamp(),
+  `updated_at` timestamp NOT NULL DEFAULT current_timestamp() ON UPDATE current_timestamp(),
+  `role_id` int(11) DEFAULT 3,
+  `is_active` tinyint(1) DEFAULT 1,
+  PRIMARY KEY (`id`),
+  UNIQUE KEY `student_no` (`student_no`),
+  UNIQUE KEY `email` (`email`),
+  UNIQUE KEY `alumni_no` (`alumni_no`),
+  KEY `uap_alumni_role_fk` (`role_id`),
+  KEY `idx_alumni_status` (`status`),
+  KEY `idx_alumni_email` (`email`),
+  CONSTRAINT `uap_alumni_ibfk_1` FOREIGN KEY (`role_id`) REFERENCES `uap_user_roles` (`id`),
+  CONSTRAINT `uap_alumni_role_fk` FOREIGN KEY (`role_id`) REFERENCES `uap_user_roles` (`id`) ON DELETE SET NULL ON UPDATE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;

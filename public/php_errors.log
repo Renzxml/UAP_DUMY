@@ -1,0 +1,595 @@
+[10-Oct-2025 16:11:55 Europe/Berlin] PHPMailer Error: 
+[10-Oct-2025 16:14:23 Europe/Berlin] PHPMailer Error: 
+[10-Oct-2025 18:40:09 Europe/Berlin] Approve POST ID: 60
+[10-Oct-2025 18:40:11 Europe/Berlin] Approve POST ID: 60
+[10-Oct-2025 18:43:12 Europe/Berlin] ✅ Approve button triggered with ID: 60
+[10-Oct-2025 18:43:14 Europe/Berlin] ✅ Approve button triggered with ID: 60
+[10-Oct-2025 18:43:35 Europe/Berlin] ✅ Approve button triggered with ID: 60
+[10-Oct-2025 18:43:37 Europe/Berlin] ✅ Approve button triggered with ID: 60
+[10-Oct-2025 18:44:53 Europe/Berlin] ✅ Approve button triggered with ID: 60
+[10-Oct-2025 18:44:57 Europe/Berlin] ✅ Approve button triggered with ID: 60
+[10-Oct-2025 18:47:22 Europe/Berlin] ✅ Approve button triggered with ID: 60
+[10-Oct-2025 18:49:17 Europe/Berlin] ✅ Approve button triggered with ID: 60
+[10-Oct-2025 18:49:17 Europe/Berlin] ⚠️ User not found or missing email for ID: 60
+[10-Oct-2025 18:51:06 Europe/Berlin] ✅ Approve button triggered with ID: 60
+[10-Oct-2025 18:51:06 Europe/Berlin] ⚠️ User not found or missing email for ID: 60
+[10-Oct-2025 18:52:13 Europe/Berlin] ✅ Approve button triggered with ID: 60
+[10-Oct-2025 18:52:13 Europe/Berlin] User lookup result: Array
+(
+    [0] => Array
+        (
+            [id] => 42
+            [city_id] => 
+            [industry_id] => 
+            [job_field_id] => 
+            [first_name] => Renzel
+            [last_name] => Rodriguez
+            [student_no] => 
+            [email] => renzrodriguez23@gmail.com
+            [is_active] => 1
+            [password] => $2y$10$SVcPESc8Idz03dAUxY2.vefncRdFeDdprwl574LvaPsexDgqMX1vy
+            [is_admin] => 1
+            [contact_number] => 
+            [course] => 
+            [year_graduated] => 
+            [proof] => 
+            [birthdate] => 
+            [status] => 
+            [employment_status] => unspecified
+            [job_title] => 
+            [company_name] => 
+            [activation_token] => 
+            [created_at] => 2025-10-10 16:25:24
+            [updated_at] => 2025-10-10 16:33:46
+        )
+
+    [1] => Array
+        (
+            [id] => 60
+            [city_id] => 
+            [industry_id] => 
+            [job_field_id] => 
+            [first_name] => renz
+            [last_name] => renz
+            [student_no] => 82734568
+            [email] => rodriguezrenzel.bsit@gmail.com
+            [is_active] => 0
+            [password] => $2y$10$VesS4FuCF0n6oTULgUwjfOZQ2/AM7FYrFtgTQHPfUJRnWeFLQ10mS
+            [is_admin] => 0
+            [contact_number] => 09728356823
+            [course] => bsit
+            [year_graduated] => 2021
+            [proof] => 68e9166f73039_Screenshot 2025-07-17 013755.png
+            [birthdate] => 
+            [status] => pending
+            [employment_status] => unspecified
+            [job_title] => 
+            [company_name] => 
+            [activation_token] => 22056b71a37e4614c7814c2c8da0e351
+            [created_at] => 2025-10-10 22:21:35
+            [updated_at] => 2025-10-11 00:20:51
+        )
+
+)
+
+[10-Oct-2025 18:52:54 Europe/Berlin] ✅ Approve button triggered with ID: 60
+[10-Oct-2025 18:52:54 Europe/Berlin] ⚠️ User not found or missing email for ID: 60
+[10-Oct-2025 18:52:58 Europe/Berlin] ✅ Approve button triggered with ID: 60
+[10-Oct-2025 18:52:58 Europe/Berlin] ⚠️ User not found or missing email for ID: 60
+[10-Oct-2025 18:53:29 Europe/Berlin] ✅ Approve button triggered with ID: 60
+[10-Oct-2025 18:53:29 Europe/Berlin] ⚠️ User not found or missing email for ID: 60
+[10-Oct-2025 18:54:12 Europe/Berlin] ✅ Approve button triggered with ID: 60
+[10-Oct-2025 18:54:12 Europe/Berlin] User lookup result: Array
+(
+    [id] => 60
+    [city_id] => 
+    [industry_id] => 
+    [job_field_id] => 
+    [first_name] => renz
+    [last_name] => renz
+    [student_no] => 82734568
+    [email] => rodriguezrenzel.bsit@gmail.com
+    [is_active] => 0
+    [password] => $2y$10$VesS4FuCF0n6oTULgUwjfOZQ2/AM7FYrFtgTQHPfUJRnWeFLQ10mS
+    [is_admin] => 0
+    [contact_number] => 09728356823
+    [course] => bsit
+    [year_graduated] => 2021
+    [proof] => 68e9166f73039_Screenshot 2025-07-17 013755.png
+    [birthdate] => 
+    [status] => pending
+    [employment_status] => unspecified
+    [job_title] => 
+    [company_name] => 
+    [activation_token] => 22056b71a37e4614c7814c2c8da0e351
+    [created_at] => 2025-10-10 22:21:35
+    [updated_at] => 2025-10-11 00:20:51
+)
+
+[10-Oct-2025 18:54:12 Europe/Berlin] PHPMailer Debug [2]: SERVER -> CLIENT: 220 smtp.gmail.com ESMTP d9443c01a7336-29034e179c3sm61913305ad.30 - gsmtp
+
+[10-Oct-2025 18:54:12 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER: EHLO localhost
+
+[10-Oct-2025 18:54:13 Europe/Berlin] PHPMailer Debug [2]: SERVER -> CLIENT: 250-smtp.gmail.com at your service, [2001:4451:47a8:f500:d07a:6975:90ca:a18a]
+250-SIZE 35882577
+250-8BITMIME
+250-STARTTLS
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+[10-Oct-2025 18:54:13 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER: STARTTLS
+
+[10-Oct-2025 18:54:13 Europe/Berlin] PHPMailer Debug [2]: SERVER -> CLIENT: 220 2.0.0 Ready to start TLS
+
+[10-Oct-2025 18:54:13 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER: EHLO localhost
+
+[10-Oct-2025 18:54:13 Europe/Berlin] PHPMailer Debug [2]: SERVER -> CLIENT: 250-smtp.gmail.com at your service, [2001:4451:47a8:f500:d07a:6975:90ca:a18a]
+250-SIZE 35882577
+250-8BITMIME
+250-AUTH LOGIN PLAIN XOAUTH2 PLAIN-CLIENTTOKEN OAUTHBEARER XOAUTH
+250-ENHANCEDSTATUSCODES
+250-PIPELINING
+250-CHUNKING
+250 SMTPUTF8
+
+[10-Oct-2025 18:54:13 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER: AUTH LOGIN
+
+[10-Oct-2025 18:54:13 Europe/Berlin] PHPMailer Debug [2]: SERVER -> CLIENT: 334 VXNlcm5hbWU6
+
+[10-Oct-2025 18:54:13 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER: [credentials hidden]
+[10-Oct-2025 18:54:14 Europe/Berlin] PHPMailer Debug [2]: SERVER -> CLIENT: 334 UGFzc3dvcmQ6
+
+[10-Oct-2025 18:54:14 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER: [credentials hidden]
+[10-Oct-2025 18:54:14 Europe/Berlin] PHPMailer Debug [2]: SERVER -> CLIENT: 235 2.7.0 Accepted
+
+[10-Oct-2025 18:54:14 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER: MAIL FROM:<renzrodriguez23@gmail.com>
+
+[10-Oct-2025 18:54:14 Europe/Berlin] PHPMailer Debug [2]: SERVER -> CLIENT: 250 2.1.0 OK d9443c01a7336-29034e179c3sm61913305ad.30 - gsmtp
+
+[10-Oct-2025 18:54:14 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER: RCPT TO:<rodriguezrenzel.bsit@gmail.com>
+
+[10-Oct-2025 18:54:14 Europe/Berlin] PHPMailer Debug [2]: SERVER -> CLIENT: 250 2.1.5 OK d9443c01a7336-29034e179c3sm61913305ad.30 - gsmtp
+
+[10-Oct-2025 18:54:14 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER: DATA
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [2]: SERVER -> CLIENT: 354 Go ahead d9443c01a7336-29034e179c3sm61913305ad.30 - gsmtp
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER: Date: Fri, 10 Oct 2025 18:54:12 +0200
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER: To: renz renz <rodriguezrenzel.bsit@gmail.com>
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER: From: UCC Alumni <renzrodriguez23@gmail.com>
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER: Subject: Your UCC Alumni Account Has Been Approved
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER: Message-ID: <MpQBRdqKTkhQsP4CNLuXSs7holwVjl17MC9AJ6U7puw@localhost>
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER: X-Mailer: PHPMailer 6.11.1 (https://github.com/PHPMailer/PHPMailer)
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER: MIME-Version: 1.0
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER: Content-Type: text/html; charset=iso-8859-1
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER: Content-Transfer-Encoding: 8bit
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER: 
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER: <!DOCTYPE html>
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER: <html>
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER: <head>
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:     <meta charset="UTF-8">
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:     <title>Verify Your Account</title>
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:     <style>
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:         body {
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:             background: #f4f6f8;
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:             font-family: 'Segoe UI', Arial, sans-serif;
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:             margin: 0;
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:             padding: 0;
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:         }
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:         .container {
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:             max-width: 480px;
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:             margin: 40px auto;
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:             background: #fff;
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:             border-radius: 8px;
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:             box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:             padding: 32px 24px;
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:         }
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:         h1 {
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:             color: #0073e6;
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:             font-size: 1.6em;
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:             margin-bottom: 16px;
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:         }
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:         p {
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:             color: #333;
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:             line-height: 1.6;
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:             margin: 12px 0;
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:         }
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:         .btn {
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:             display: inline-block;
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:             padding: 12px 28px;
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:             background-color: #0073e6;
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:             color: #fff;
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:             text-decoration: none;
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:             border-radius: 4px;
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:             font-weight: bold;
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:             margin: 18px 0;
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:             transition: background 0.2s;
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:         }
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:         .btn:hover {
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:             background-color: #005bb5;
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:         }
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:         .footer {
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:             margin-top: 28px;
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:             color: #888;
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:             font-size: 0.95em;
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:             text-align: center;
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:         }
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:         .url {
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:             word-break: break-all;
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:             color: #0073e6;
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:         }
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:     </style>
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER: </head>
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER: <body>
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:     <div class="container">
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:         <h1>Welcome to UCC Alumni!</h1>
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:         <p>Hello renz renz,</p>
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:         <p>You have been invited to join the <strong>UCC Alumni</strong>.</p>
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:         <p>Click the button below to verify your account and access the portal:</p>
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:         <a href="/alumni/public/?url=user/verify&email=rodriguezrenzel.bsit%40gmail.com" class="btn">Verify Account</a>
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:         <p>If the button doesn’t work, copy and paste this URL into your browser:</p>
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:         <p class="url"><a href="/alumni/public/?url=user/verify&email=rodriguezrenzel.bsit%40gmail.com">/alumni/public/?url=user/verify&email=rodriguezrenzel.bsit%40gmail.com</a></p>
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:         <div class="footer">
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:             <p>Welcome aboard!</p>
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:             <p>— UCC Alumni Portal Team</p>
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:         </div>
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER:     </div>
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER: </body>
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER: </html>
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER: 
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER: .
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [2]: SERVER -> CLIENT: 250 2.0.0 OK  1760115255 d9443c01a7336-29034e179c3sm61913305ad.30 - gsmtp
+
+[10-Oct-2025 18:54:15 Europe/Berlin] PHPMailer Debug [1]: CLIENT -> SERVER: QUIT
+
+[10-Oct-2025 18:54:16 Europe/Berlin] PHPMailer Debug [2]: SERVER -> CLIENT: 221 2.0.0 closing connection d9443c01a7336-29034e179c3sm61913305ad.30 - gsmtp
+
+[10-Oct-2025 18:54:16 Europe/Berlin] ✅ Email sent successfully to rodriguezrenzel.bsit@gmail.com
+[11-Oct-2025 11:45:53 Europe/Berlin] PHP Fatal error:  Cannot declare class careersModel, because the name is already in use in C:\xampp\htdocs\alumni\app\models\user\communityModel.php on line 3
+[11-Oct-2025 11:45:54 Europe/Berlin] PHP Fatal error:  Cannot declare class careersModel, because the name is already in use in C:\xampp\htdocs\alumni\app\models\user\communityModel.php on line 3
+[11-Oct-2025 11:45:54 Europe/Berlin] PHP Fatal error:  Cannot declare class careersModel, because the name is already in use in C:\xampp\htdocs\alumni\app\models\user\communityModel.php on line 3
+[11-Oct-2025 11:45:54 Europe/Berlin] PHP Fatal error:  Cannot declare class careersModel, because the name is already in use in C:\xampp\htdocs\alumni\app\models\user\communityModel.php on line 3
+[11-Oct-2025 11:45:57 Europe/Berlin] PHP Fatal error:  Cannot declare class careersModel, because the name is already in use in C:\xampp\htdocs\alumni\app\models\user\communityModel.php on line 3
+[11-Oct-2025 11:45:58 Europe/Berlin] PHP Fatal error:  Cannot declare class careersModel, because the name is already in use in C:\xampp\htdocs\alumni\app\models\user\communityModel.php on line 3
+[11-Oct-2025 11:45:58 Europe/Berlin] PHP Fatal error:  Cannot declare class careersModel, because the name is already in use in C:\xampp\htdocs\alumni\app\models\user\communityModel.php on line 3
+[11-Oct-2025 11:46:35 Europe/Berlin] PHP Fatal error:  Cannot declare class careersModel, because the name is already in use in C:\xampp\htdocs\alumni\app\models\user\communityModel.php on line 3
+[11-Oct-2025 11:47:39 Europe/Berlin] PHP Fatal error:  Cannot declare class careersModel, because the name is already in use in C:\xampp\htdocs\alumni\app\models\user\communityModel.php on line 3
+[11-Oct-2025 11:48:45 Europe/Berlin] PHP Fatal error:  Cannot declare class careersModel, because the name is already in use in C:\xampp\htdocs\alumni\app\models\user\communityModel.php on line 3
+[11-Oct-2025 11:48:46 Europe/Berlin] PHP Fatal error:  Cannot declare class careersModel, because the name is already in use in C:\xampp\htdocs\alumni\app\models\user\communityModel.php on line 3
+[11-Oct-2025 11:48:46 Europe/Berlin] PHP Fatal error:  Cannot declare class careersModel, because the name is already in use in C:\xampp\htdocs\alumni\app\models\user\communityModel.php on line 3
+[11-Oct-2025 11:48:47 Europe/Berlin] PHP Fatal error:  Cannot declare class careersModel, because the name is already in use in C:\xampp\htdocs\alumni\app\models\user\communityModel.php on line 3
+[11-Oct-2025 11:48:47 Europe/Berlin] PHP Fatal error:  Cannot declare class careersModel, because the name is already in use in C:\xampp\htdocs\alumni\app\models\user\communityModel.php on line 3
+[11-Oct-2025 11:49:03 Europe/Berlin] PHP Fatal error:  Cannot declare class careersModel, because the name is already in use in C:\xampp\htdocs\alumni\app\models\user\communityModel.php on line 3
+[11-Oct-2025 11:49:04 Europe/Berlin] PHP Fatal error:  Cannot declare class careersModel, because the name is already in use in C:\xampp\htdocs\alumni\app\models\user\communityModel.php on line 3
+[11-Oct-2025 11:49:04 Europe/Berlin] PHP Fatal error:  Cannot declare class careersModel, because the name is already in use in C:\xampp\htdocs\alumni\app\models\user\communityModel.php on line 3
+[11-Oct-2025 11:49:04 Europe/Berlin] PHP Fatal error:  Cannot declare class careersModel, because the name is already in use in C:\xampp\htdocs\alumni\app\models\user\communityModel.php on line 3
+[11-Oct-2025 11:52:29 Europe/Berlin] PHP Fatal error:  Cannot declare class careersModel, because the name is already in use in C:\xampp\htdocs\alumni\app\models\user\communityModel.php on line 3
+[11-Oct-2025 11:52:30 Europe/Berlin] PHP Fatal error:  Cannot declare class careersModel, because the name is already in use in C:\xampp\htdocs\alumni\app\models\user\communityModel.php on line 3
+[11-Oct-2025 11:52:30 Europe/Berlin] PHP Fatal error:  Cannot declare class careersModel, because the name is already in use in C:\xampp\htdocs\alumni\app\models\user\communityModel.php on line 3
+[11-Oct-2025 11:52:32 Europe/Berlin] PHP Fatal error:  Cannot declare class careersModel, because the name is already in use in C:\xampp\htdocs\alumni\app\models\user\communityModel.php on line 3
+[14-Oct-2025 21:55:58 Europe/Berlin] PHP Fatal error:  Cannot redeclare adminController::community_management() in C:\xampp\htdocs\alumni\app\controllers\AdminController.php on line 584
+[27-Oct-2025 09:14:51 UTC] PHP Deprecated:  Optional parameter $id declared before required parameter $data is implicitly treated as a required parameter in /home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/models/user/profileModel.php on line 50
+[27-Oct-2025 09:14:51 UTC] PHP Deprecated:  Optional parameter $id declared before required parameter $data is implicitly treated as a required parameter in /home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/models/user/profileModel.php on line 104
+[29-Oct-2025 14:10:50 UTC] PHP Fatal error:  Cannot redeclare userController::home() in /home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/controllers/UserController.php on line 63
+[29-Oct-2025 14:10:57 UTC] PHP Fatal error:  Cannot redeclare userController::home() in /home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/controllers/UserController.php on line 63
+[29-Oct-2025 14:11:25 UTC] PHP Fatal error:  Cannot redeclare userController::home() in /home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/controllers/UserController.php on line 63
+[29-Oct-2025 14:11:29 UTC] PHP Fatal error:  Cannot redeclare userController::home() in /home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/controllers/UserController.php on line 63
+[29-Oct-2025 14:11:45 UTC] PHP Fatal error:  Cannot redeclare userController::home() in /home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/controllers/UserController.php on line 60
+[29-Oct-2025 14:12:07 UTC] PHP Fatal error:  Cannot redeclare userController::home() in /home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/controllers/UserController.php on line 60
+[29-Oct-2025 14:12:24 UTC] PHP Fatal error:  Cannot redeclare userController::home() in /home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/controllers/UserController.php on line 60
+[29-Oct-2025 14:15:24 UTC] PHP Fatal error:  Cannot redeclare userController::home() in /home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/controllers/UserController.php on line 60
+[29-Oct-2025 14:15:56 UTC] PHP Fatal error:  Cannot redeclare userController::home() in /home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/controllers/UserController.php on line 60
+[29-Oct-2025 14:15:59 UTC] PHP Fatal error:  Cannot redeclare userController::home() in /home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/controllers/UserController.php on line 60
+[29-Oct-2025 14:21:00 UTC] PHP Fatal error:  Cannot redeclare userController::test() in /home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/controllers/UserController.php on line 113
+[29-Oct-2025 14:21:41 UTC] PHP Fatal error:  Cannot redeclare userController::test() in /home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/controllers/UserController.php on line 113
+[29-Oct-2025 14:23:57 UTC] PHP Fatal error:  Cannot redeclare userController::test() in /home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/controllers/UserController.php on line 113
+[29-Oct-2025 14:24:06 UTC] PHP Fatal error:  Cannot redeclare userController::test() in /home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/controllers/UserController.php on line 113
+[29-Oct-2025 14:24:12 UTC] PHP Fatal error:  Cannot redeclare userController::test() in /home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/controllers/UserController.php on line 113
+[29-Oct-2025 14:24:22 UTC] PHP Fatal error:  Cannot redeclare userController::test() in /home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/controllers/UserController.php on line 113
+[29-Oct-2025 14:26:30 UTC] PHP Fatal error:  Cannot redeclare userController::test() in /home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/controllers/UserController.php on line 113
+[29-Oct-2025 16:51:51 UTC] reCAPTCHA v2 Result: FAILED
+[29-Oct-2025 16:51:54 UTC] reCAPTCHA v2 Result: FAILED
+[29-Oct-2025 16:51:58 UTC] reCAPTCHA v2 Result: FAILED
+[29-Oct-2025 16:52:04 UTC] reCAPTCHA v2 Result: FAILED
+[29-Oct-2025 16:53:14 UTC] reCAPTCHA v2 Result: FAILED
+[29-Oct-2025 16:53:17 UTC] reCAPTCHA v2 Result: FAILED
+[29-Oct-2025 16:53:36 UTC] reCAPTCHA v2 Result: FAILED
+[29-Oct-2025 16:54:51 UTC] reCAPTCHA v2: Empty response received
+[29-Oct-2025 16:54:54 UTC] reCAPTCHA v2 Result: FAILED
+[29-Oct-2025 16:54:56 UTC] reCAPTCHA v2 Result: FAILED
+[29-Oct-2025 16:55:09 UTC] reCAPTCHA v2 Result: FAILED
+[29-Oct-2025 16:57:14 UTC] reCAPTCHA v2 Result: FAILED
+[29-Oct-2025 16:57:25 UTC] reCAPTCHA v2 Result: FAILED
+[29-Oct-2025 16:57:56 UTC] reCAPTCHA v2 Result: FAILED
+[29-Oct-2025 16:58:16 UTC] reCAPTCHA v2 Result: FAILED
+[29-Oct-2025 17:00:11 UTC] reCAPTCHA v2 cURL Response: {
+  "success": false,
+  "error-codes": [
+    "invalid-input-response"
+  ]
+}
+[29-Oct-2025 17:00:11 UTC] reCAPTCHA v2 Success: false
+[29-Oct-2025 17:00:11 UTC] reCAPTCHA v2 Error Codes: Array
+(
+    [0] => invalid-input-response
+)
+
+[29-Oct-2025 19:00:43 UTC] reCAPTCHA v2 Result: FAILED
+[29-Oct-2025 19:16:34 UTC] reCAPTCHA v2 failed: {"success":false,"error-codes":["invalid-input-response"]}
+[29-Oct-2025 19:16:44 UTC] reCAPTCHA v2 failed: {"success":false,"error-codes":["invalid-input-response"]}
+[29-Oct-2025 19:16:46 UTC] reCAPTCHA v2 failed: {"success":false,"error-codes":["invalid-input-response"]}
+[29-Oct-2025 19:17:02 UTC] reCAPTCHA v2 failed: {"success":false,"error-codes":["invalid-input-response"]}
+[29-Oct-2025 19:17:31 UTC] reCAPTCHA v2 failed: {"success":false,"error-codes":["invalid-input-response"]}
+[29-Oct-2025 19:17:50 UTC] reCAPTCHA v2 failed: {"success":false,"error-codes":["invalid-input-response"]}
+[29-Oct-2025 19:25:54 UTC] PHP Fatal error:  Cannot redeclare GuestController::events() in /home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/controllers/GuestController.php on line 275
+[29-Oct-2025 19:25:56 UTC] PHP Fatal error:  Cannot redeclare GuestController::events() in /home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/controllers/GuestController.php on line 275
+[29-Oct-2025 19:25:56 UTC] PHP Fatal error:  Cannot redeclare GuestController::events() in /home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/controllers/GuestController.php on line 275
+[29-Oct-2025 19:25:56 UTC] PHP Fatal error:  Cannot redeclare GuestController::events() in /home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/controllers/GuestController.php on line 275
+[29-Oct-2025 19:33:58 UTC] reCAPTCHA v2 failed: {"success":false,"error-codes":["invalid-input-response"]}
+[05-Nov-2025 17:40:28 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:28 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:28 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:28 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:29 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:29 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:29 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:29 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:29 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:29 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:29 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:29 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:29 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:29 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:29 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:29 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:29 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:29 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:29 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:29 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:31 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:31 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:31 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:31 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:31 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:31 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:31 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:31 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:31 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:31 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:31 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:31 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:31 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:31 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:31 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:32 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:32 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:32 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:32 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:32 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:37 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:37 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:37 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:37 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:37 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:37 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:37 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:37 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:37 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:37 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:37 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:38 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:38 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:38 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:38 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:38 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:38 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:38 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:38 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:39 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:39 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:39 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:39 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:39 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:39 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:40 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:40 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:40 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:40 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:40 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:40 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:40 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:40 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:40 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:40 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:40 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:40 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:40 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:40 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:45 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:45 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:46 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:46 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:46 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:46 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:46 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:46 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:46 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:46 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:46 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:46 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:46 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:46 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:46 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:46 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:46 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:47 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:47 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:40:47 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:06 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:06 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:06 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:06 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:06 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:06 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:06 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:07 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:07 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:07 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:07 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:07 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:07 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:07 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:07 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:07 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:07 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:07 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:07 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:08 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:09 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:09 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:09 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:09 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:09 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:09 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:09 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:09 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:09 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:09 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:09 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:09 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:09 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:09 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:09 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:10 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:10 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:10 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:10 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:15 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:15 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:15 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:15 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:15 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:15 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:15 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:16 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:16 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:16 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:16 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:16 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:16 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:16 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:16 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:16 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:16 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:16 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:16 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:17 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:17 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:17 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:17 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:17 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:17 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:17 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:17 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:17 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:17 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:17 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:17 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:18 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:18 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:18 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:18 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:18 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:18 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:18 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:18 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 17:41:18 UTC] Router Error: include(/home/u204929357/domains/ucc.bsit4c.com/public_html/alumniportal/app/views/layouts/../css/unauthorized_styles.css): Failed to open stream: No such file or directory
+[05-Nov-2025 19:37:43 UTC] SessionHelper: Session destroyed successfully
+[07-Nov-2025 05:24:20 UTC] SessionHelper: Session destroyed successfully
+[14-Nov-2025 03:53:50 Europe/Berlin] SessionHelper: Session destroyed successfully
